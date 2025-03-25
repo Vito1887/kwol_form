@@ -22,7 +22,6 @@ const User: React.FC = () => {
       </Page>
     );
   }
-
   const { name, phone, email } = user;
 
   return (
