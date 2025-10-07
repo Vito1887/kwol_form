@@ -5,7 +5,6 @@ import { Locales } from 'src/i18n';
 
 export type ID = string;
 export type Email = string;
-export type DateTime = string;
 
 export type ModalMode = 'base' | 'light' | 'inky';
 
@@ -16,6 +15,8 @@ export type Scheme = {
 
 export type IconBaseProps = {
   size?: number;
+  width?: number;
+  height?: number;
   fill?: string;
 };
 

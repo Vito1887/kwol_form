@@ -29,12 +29,20 @@ msgid "components.routes.pages.Main.title"
 msgstr "Главная"
 
 msgctxt "base"
+msgid "components.routes.pages.Register.title"
+msgstr "Регистрация"
+
+msgctxt "base"
 msgid "components.routes.pages.User.notFound"
 msgstr "Пользователь не найден"
 
 msgctxt "base"
 msgid "components.routes.pages.User.title"
 msgstr "Главная страница"
+
+msgctxt "base"
+msgid "components.routes.pages.Users.title"
+msgstr "Пользователи"
 
 msgctxt "base"
 msgid "components.templates.WithHeader.goBack"

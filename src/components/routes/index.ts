@@ -23,6 +23,16 @@ export const pages: Record<PAGES, PageRoute> = {
     title: 'components.routes.pages.Main.title',
     component: lazy(() => import('src/components/routes/pages/Main')),
   },
+  [PAGES.REGISTER]: {
+    access: 'all',
+    title: 'components.routes.pages.Register.title',
+    component: lazy(() => import('src/components/routes/pages/Register')),
+  },
+  [PAGES.USERS]: {
+    access: 'all',
+    title: 'components.routes.pages.Users.title',
+    component: lazy(() => import('src/components/routes/pages/Users')),
+  },
   [PAGES.USER]: {
     access: 'all',
     title: 'components.routes.pages.User.title',

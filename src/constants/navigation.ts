@@ -3,6 +3,8 @@ export enum PAGES {
   ERROR_404 = '*',
 
   USER = '/:orderUID',
+  REGISTER = '/register',
+  USERS = '/users',
 }
 
 export const routes = Object.values(PAGES)

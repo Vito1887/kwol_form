@@ -6,6 +6,8 @@ export const base = {
 
   'components.organisms.Page.title': 'Main',
 
+  'components.routes.pages.Register.title': 'Register',
+  'components.routes.pages.Users.title': 'Users',
   'components.routes.pages.Error404.body':
     'This is not the page you’re looking for :(',
   'components.routes.pages.Error404.title': '404 Not found',

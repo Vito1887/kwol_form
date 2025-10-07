@@ -22,6 +22,7 @@
 
   /* Surface */
   --COLOR_FOREGROUND: rgba(255, 255, 255, 1); /* #FFFFFF */
+  --COLOR_BACKGROUND: rgba(231, 234, 250, 1); /* #E7EAFA */
   --COLOR_BLURRED_FOREGROUND: rgba(255, 255, 255, 0.3); /* #FFFFFF */
   --COLOR_SECONDARY_BACKGROUND: rgba(243, 245, 251, 1); /* #F3F5FB */
   --COLOR_POP_UP_BACKGROUND: rgba(38, 26, 89, 0.9); /* #261A59 */
@@ -67,8 +68,10 @@
 
   --PADDING_2: 2px;
   --PADDING_4: 4px;
+  --PADDING_8: 8px;
   --PADDING_10: 10px;
   --PADDING_20: 20px;
   --PADDING_30: 30px;
   --PADDING_40: 40px;
+  --PADDING_60: 60px;
 }

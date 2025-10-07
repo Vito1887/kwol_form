@@ -1,25 +1,8 @@
-# ts-redux-template
+# kwol_form
 
-Code template
+User registration form
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
-## Infrastructure
-
-TODO
-
-## Environment variables
-
-You can run a project in several modes, depending on the mode, one or another backend will be used.
-
-Available env modes:
-
-- `local` (default in watch mode)
-- `staging`
-- `production`
-
-You can run a project in any of the listed modes. To do this, create a file `.env.local` in the root of the repository (
-**note that this file should be ignored by the `git`**) and put the line `REACT_APP_PUBLIC_ENV` in it. For example:
 
 ```sh
 echo "REACT_APP_PUBLIC_ENV=staging" >> .env
@@ -27,6 +10,15 @@ echo "REACT_APP_PUBLIC_ENV=staging" >> .env
 
 For details see [code](src/constants/env.ts)
 and [CRA documentation](https://create-react-app.dev/docs/adding-custom-environment-variables/).
+
+## Styles
+
+Project uses Tailwind CSS (via PostCSS + Vite) and CSS Modules.
+
+- Config: `tailwind.config.js`
+- PostCSS: `postcss.config.js`
+- Directives in `src/styles/global.css`
+- CDN is disabled to avoid the production warning.
 
 ## Pre requirements
 

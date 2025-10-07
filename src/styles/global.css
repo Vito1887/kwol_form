@@ -5,6 +5,10 @@
     url(src/assets/fonts/SFUIDisplay-Regular.ttf) format('truetype');
 }
 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
@@ -20,7 +24,7 @@ code {
 }
 
 .app {
-  background-color: var(--COLOR_FOREGROUND);
+  background-color: var(--COLOR_BACKGROUND);
 }
 
 /* ------- TEXT STYLES ------- */
@@ -28,13 +32,13 @@ code {
 .text {
   font-size: var(--FONT_SIZE_TEXT);
   line-height: var(--LINE_HEIGHT_20);
-  color: var(--COLOR_PRIMARY);
+  color: #1f2937; /* gray-800 */
 }
 
 .subtext {
   font-size: var(--FONT_SIZE_SUB_TEXT);
   line-height: var(--LINE_HEIGHT_16);
-  color: var(--COLOR_PRIMARY);
+  color: #6b7280; /* gray-500 */
 }
 
 .text-style-thick {

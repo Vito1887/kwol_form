@@ -10,8 +10,10 @@ export const base = {
     'Это не та страница, которую вы ищете :(',
   'components.routes.pages.Error404.title': '404 Не найдено',
   'components.routes.pages.Main.title': 'Главная',
+  'components.routes.pages.Register.title': 'Регистрация',
   'components.routes.pages.User.notFound': 'Пользователь не найден',
   'components.routes.pages.User.title': 'Главная страница',
+  'components.routes.pages.Users.title': 'Пользователи',
 
   'components.templates.WithHeader.goBack': 'Вернуться на предыдущий экран',
 };

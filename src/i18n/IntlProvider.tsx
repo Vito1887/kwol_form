@@ -10,14 +10,20 @@ type Props = {
 };
 
 export const IntlProvider: React.FC<Props> = ({ children }) => {
-  const { locale } = useSelector((state: ReduxState) => state.user.geoInfo);
+  const userLocale = useSelector(
+    (state: ReduxState) => state.user.geoInfo?.locale
+  );
+
+  const locale = (userLocale || defaultLocale) as keyof typeof locales;
 
   return (
     <Provider
       defaultLocale={defaultLocale}
       key={locale}
       locale={locale}
-      messages={locales[locale].dictionary}
+      messages={
+        locales[locale]?.dictionary || locales[defaultLocale].dictionary
+      }
       textComponent={React.Fragment}
     >
       {children}
