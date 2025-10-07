@@ -8,7 +8,7 @@
   position: relative;
   box-sizing: border-box;
   margin: 0 auto;
-  padding: var(--PADDING_10) var(--PADDING_30) var(--PADDING_40);
+  padding: var(--PADDING_10) 0 var(--PADDING_40);
   background-color: var(--COLOR_BACKGROUND);
   box-shadow: 0 10px 30px var(--COLOR_SHADOW_GENERAL);
 }

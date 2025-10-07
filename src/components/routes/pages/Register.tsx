@@ -84,9 +84,9 @@ export default function Register() {
 
   return (
     <Page template="entry" title>
-      <div className="h-screen flex flex-col items-center bg-[#E7EAFA]">
-        <div className="w-full md:max-w-md mt-16 md:mt-24 rounded-t-3xl md:rounded-3xl bg-white shadow-[0_8px_24px_rgba(179,179,199,0.2)] p-6 md:p-8">
-          <h1 className="text-4xl font-semibold text-center mb-6">
+      <div className="h-screen flex flex-col items-center bg-[#E7EAFA] w-full">
+        <div className="w-full md:max-w-md mt-16 md:mt-24 rounded-t-3xl md:rounded-3xl bg-white shadow-[0_8px_24px_rgba(179,179,199,0.2)] p-6 md:p-8 box-border">
+          <h1 className="text-3xl md:text-4xl font-semibold text-center mb-6 break-words">
             Регистрация
           </h1>
 
@@ -100,7 +100,7 @@ export default function Register() {
                   name="email"
                   type="email"
                   placeholder="Введи почту"
-                  className="w-full rounded-xl border border-gray-200 px-4 py-3 outline-none focus:ring-2 focus:ring-[#2F5BFF] placeholder:text-gray-400"
+                  className="w-full rounded-xl border border-gray-200 px-4 py-3 outline-none focus:ring-2 focus:ring-[#2F5BFF] placeholder:text-gray-400 break-words"
                   value={formik.values.email}
                   onChange={formik.handleChange}
                   onBlur={formik.handleBlur}
@@ -115,7 +115,7 @@ export default function Register() {
                     onChange={formik.handleChange}
                     className="mt-1"
                   />
-                  <span>
+                  <span className="break-words">
                     Я подтверждаю согласие с{' '}
                     <a href="#" className="text-[#2F5BFF]">
                       политикой конфиденциальности
